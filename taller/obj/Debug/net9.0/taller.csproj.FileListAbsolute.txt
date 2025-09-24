@@ -12,3 +12,4 @@ C:\Users\HP\OneDrive\Documentos\Taller2\taller\obj\Debug\net9.0\refint\taller.dl
 C:\Users\HP\OneDrive\Documentos\Taller2\taller\obj\Debug\net9.0\taller.pdb
 C:\Users\HP\OneDrive\Documentos\Taller2\taller\obj\Debug\net9.0\taller.genruntimeconfig.cache
 C:\Users\HP\OneDrive\Documentos\Taller2\taller\obj\Debug\net9.0\ref\taller.dll
+C:\Users\HP\OneDrive\Documentos\Taller2\taller\obj\Debug\net9.0\taller.sourcelink.json

@@ -23,5 +23,7 @@ internal class Program
         p.telefono = Console.ReadLine();
         System.Console.WriteLine("Email: ");
         p.email = Console.ReadLine();
+
+        System.Console.WriteLine("Tus datos son: {p.mostrarDatos()}")
     }
 }
