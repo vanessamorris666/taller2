@@ -24,6 +24,6 @@ internal class Program
         System.Console.WriteLine("Email: ");
         p.email = Console.ReadLine();
 
-        System.Console.WriteLine("Tus datos son: {p.mostrarDatos()}")
+        System.Console.WriteLine("Tus datos son: " + p.mostrarDatos())
     }
 }
